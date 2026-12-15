@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+:root {
+  --bg-canvas: #080a0f;
+  --bg-terminal: #090c10;
+  --bg-surface: #11151e;
+  --bg-hover: #171c28;
+  --border-hairline: #1f2636;
+  --text-primary: #eaecef;
+  --text-secondary: #848e9c;
+  --accent-green: #0ecb81;
+  --accent-red: #f6465d;
+  --accent-amber: #f0b90b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shiny Black Obsidian Glass Panel (60fps GPU-composited specular surface) */
+.box-panel {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.015) 34%, rgba(0, 0, 0, 0) 62%),
+    linear-gradient(180deg, rgba(23, 29, 43, 0.86) 0%, rgba(12, 15, 23, 0.94) 55%, rgba(7, 9, 14, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.72),
+    0 10px 28px -12px rgba(0, 0, 0, 0.78);
+  contain: layout style paint;
+}
+
+.box-panel-interactive {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.015) 34%, rgba(0, 0, 0, 0) 62%),
+    linear-gradient(180deg, rgba(23, 29, 43, 0.86) 0%, rgba(12, 15, 23, 0.94) 55%, rgba(7, 9, 14, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.72),
+    0 10px 28px -12px rgba(0, 0, 0, 0.78);
+  contain: layout style paint;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.box-panel-interactive:hover {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.025) 38%, rgba(0, 0, 0, 0) 68%),
+    linear-gradient(180deg, rgba(30, 38, 56, 0.9) 0%, rgba(16, 20, 30, 0.96) 55%, rgba(9, 12, 18, 0.99) 100%);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Highlighted Obsidian Glass Box (crisp mint-accented specular rim) */
+.box-panel-highlight {
+  background:
+    linear-gradient(135deg, rgba(14, 203, 129, 0.1) 0%, rgba(255, 255, 255, 0.065) 28%, rgba(255, 255, 255, 0.015) 54%, rgba(0, 0, 0, 0) 78%),
+    linear-gradient(180deg, rgba(26, 34, 50, 0.9) 0%, rgba(13, 17, 26, 0.96) 55%, rgba(7, 9, 14, 0.99) 100%);
+  border: 1px solid rgba(118, 250, 197, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.78),
+    0 12px 30px -12px rgba(0, 0, 0, 0.82);
+  contain: layout style paint;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.box-panel-highlight:hover {
+  border-color: rgba(14, 203, 129, 0.52);
+  background:
+    linear-gradient(135deg, rgba(14, 203, 129, 0.14) 0%, rgba(255, 255, 255, 0.085) 32%, rgba(255, 255, 255, 0.02) 58%, rgba(0, 0, 0, 0) 80%),
+    linear-gradient(180deg, rgba(31, 40, 58, 0.92) 0%, rgba(15, 20, 30, 0.97) 55%, rgba(8, 10, 16, 1) 100%);
+}
+
+/* Shiny Black Obsidian Sticky Header Bar */
+.glass-header-obsidian {
+  background:
+    linear-gradient(180deg, rgba(24, 30, 44, 0.94) 0%, rgba(10, 13, 20, 0.98) 65%, rgba(7, 9, 14, 1) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 6px 20px -8px rgba(0, 0, 0, 0.75);
+}
+
+/* Glossy Shiny Mint Primary Button */
+.btn-mint-shiny {
+  position: relative;
+  overflow: hidden;
+  color: #05160e;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.06) 38%, rgba(255, 255, 255, 0) 58%),
+    linear-gradient(180deg, #42f2ad 0%, #0ecb81 48%, #099e63 100%);
+  border: 1px solid rgba(118, 250, 197, 0.72);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.56),
+    inset 0 -1px 0 rgba(3, 62, 38, 0.5),
+    0 3px 10px -2px rgba(0, 0, 0, 0.55);
+  transition: filter 150ms ease, transform 120ms ease, border-color 150ms ease;
+}
+
+.btn-mint-shiny:hover:not(:disabled) {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.44) 0%, rgba(255, 255, 255, 0.1) 42%, rgba(255, 255, 255, 0) 64%),
+    linear-gradient(180deg, #5ef8ba 0%, #16dc8e 48%, #0cb472 100%);
+  border-color: rgba(160, 255, 217, 0.9);
+}
+
+.btn-mint-shiny:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 2px rgba(3, 62, 38, 0.55),
+    0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Glossy Shiny Black Obsidian Secondary Button */
+.btn-black-shiny {
+  position: relative;
+  overflow: hidden;
+  color: #eaecef;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.025) 38%, rgba(0, 0, 0, 0) 64%),
+    linear-gradient(180deg, #22293b 0%, #121723 50%, #080a0f 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.78),
+    0 3px 10px -2px rgba(0, 0, 0, 0.62);
+  transition: border-color 150ms ease, background 150ms ease, transform 120ms ease;
+}
+
+.btn-black-shiny:hover:not(:disabled) {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 42%, rgba(0, 0, 0, 0) 68%),
+    linear-gradient(180deg, #2b344a 0%, #171d2c 50%, #0b0e16 100%);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.btn-black-shiny:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.8),
+    0 1px 4px rgba(0, 0, 0, 0.55);
+}
+
+@keyframes meshDrift {
+  0% {
+    transform: translate3d(-4%, -2%, 0) scale(1);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.06);
+    opacity: 0.22;
+  }
+  100% {
+    transform: translate3d(-4%, -2%, 0) scale(1);
+    opacity: 0.18;
+  }
+}
+
+.gpu-mesh-drift {
+  opacity: 0.22;
+  will-change: transform, opacity;
+  animation: meshDrift 18s ease-in-out infinite;
+  background-image:
+    radial-gradient(48% 55% at 22% 24%, rgba(14, 203, 129, 0.24) 0%, rgba(14, 203, 129, 0) 70%),
+    radial-gradient(46% 52% at 78% 18%, rgba(59, 130, 246, 0.2) 0%, rgba(59, 130, 246, 0) 72%),
+    radial-gradient(40% 44% at 54% 72%, rgba(240, 185, 11, 0.08) 0%, rgba(240, 185, 11, 0) 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .gpu-mesh-drift {
+    animation: none;
+    transform: none;
+    opacity: 0.16;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1f2636 #090c10;
+}
