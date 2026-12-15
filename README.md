@@ -4,10 +4,10 @@
 
 Built for **Superteam Earn × CoinGecko: Long Tail (Analytics with CoinGecko Data)**.
 
-- **Live App (Vercel):** `https://<your-cohortscope-app>.vercel.app`
+- **Live App (Vercel):** https://cohort-scope.vercel.app (Terminal: https://cohort-scope.vercel.app/terminal)
 - **3-Minute Demo Video:** `https://<your-demo-video-link>`
-- **Solana Action / Blink:** `https://<your-cohortscope-app>.vercel.app/api/actions/autopsy`
-- **Streamable HTTP MCP Server:** `https://<your-cohortscope-app>.vercel.app/api/mcp`
+- **Solana Action / Blink:** https://cohort-scope.vercel.app/api/actions/autopsy
+- **Streamable HTTP MCP Server:** https://cohort-scope.vercel.app/api/mcp
 
 ---
 
@@ -92,7 +92,7 @@ Stateless Streamable HTTP MCP endpoint (`@modelcontextprotocol/sdk`) exposing 6 
   "mcpServers": {
     "cohortscope": {
       "type": "http",
-      "url": "http://localhost:3000/api/mcp"
+      "url": "https://cohort-scope.vercel.app/api/mcp"
     }
   }
 }

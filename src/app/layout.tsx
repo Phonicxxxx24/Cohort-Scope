@@ -15,6 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://cohort-scope.vercel.app'),
   title: 'CohortScope: Solana Market-Mechanics & Launch Cohort Autopsy Terminal',
   description:
     'Dissect who is winning vs. who is providing exit liquidity on Solana token launches using CoinGecko Analyst data and live Solana RPC.',

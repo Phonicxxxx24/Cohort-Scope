@@ -378,7 +378,9 @@ export function TerminalClient({
 
   const topPoolForEmbed = rows[0]?.poolAddress ?? null;
   const embedOrigin =
-    typeof window !== 'undefined' ? window.location.origin : 'https://cohortscope.app';
+    typeof window !== 'undefined'
+      ? window.location.origin
+      : 'https://cohort-scope.vercel.app';
 
   const copyEmbedCode = async (kind: 'overview' | 'autopsy' | 'mcp', html: string) => {
     try {

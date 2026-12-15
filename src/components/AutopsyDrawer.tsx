@@ -163,7 +163,9 @@ export function AutopsyDrawer({
 
   const data = payload?.data ?? null;
   const embedOrigin =
-    typeof window !== 'undefined' ? window.location.origin : 'https://cohortscope.app';
+    typeof window !== 'undefined'
+      ? window.location.origin
+      : 'https://cohort-scope.vercel.app';
   const iframeSnippet = `<iframe src="${embedOrigin}/embed/autopsy/${poolAddress}" width="100%" height="440" style="border:1px solid #1F2636;border-radius:6px;background:#090C10;" loading="lazy"></iframe>`;
 
   return (
