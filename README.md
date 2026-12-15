@@ -3,15 +3,16 @@
 **Solana Market-Mechanics, Launch Cohort Autopsy & Agent Intelligence Terminal**
 
 Built for **Superteam Earn × CoinGecko: Long Tail (Analytics with CoinGecko Data)**.
+<img width="1887" height="922" alt="Screenshot 2026-12-15 230430" src="https://github.com/user-attachments/assets/261eae01-3a7d-405f-833b-012493c1274f" />
 
 - **Live App (Vercel):** https://cohort-scope.vercel.app (Terminal: https://cohort-scope.vercel.app/terminal)
-- **3-Minute Demo Video:** `https://<your-demo-video-link>`
+- **3-Minute Demo Video:** `https://youtu.be/Cjbgn-450V4`
 - **Solana Action / Blink:** https://cohort-scope.vercel.app/api/actions/autopsy
 - **Streamable HTTP MCP Server:** https://cohort-scope.vercel.app/api/mcp
 
 ---
 
-## Why CohortScope? (Usable Today by 3 Audiences)
+## Why CohortScope?
 
 Surface DEX dashboards rank tokens by raw 24h USD volume, which routinely masks automated wash churn, single-sided sell pressure, and exit-liquidity traps. CohortScope dissects **"Who is winning vs. who is providing exit liquidity?"** using deterministic, zero-LLM-math TypeScript analytics (`src/lib/analytics/`) backed by canonical sorted-key JSON **SHA-256 `DataReceipts`** (`GET /api/receipts/[id]`):
 
