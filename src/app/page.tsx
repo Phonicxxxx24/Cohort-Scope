@@ -98,7 +98,7 @@ export default function LandingPage() {
                   prefetch={false}
                   className="btn-mint-shiny inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold"
                 >
-                  Launch Boxy Terminal
+                  Launch Terminal
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
