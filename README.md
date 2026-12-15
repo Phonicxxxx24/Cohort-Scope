@@ -1,9 +1,9 @@
 # CohortScope
+<img width="1887" height="922" alt="Screenshot 2026-12-15 230430" src="https://github.com/user-attachments/assets/53f52888-12e7-4520-8ce1-3cdd6f84625a" />
 
 **Solana Market-Mechanics, Launch Cohort Autopsy & Agent Intelligence Terminal**
 
 Built for **Superteam Earn × CoinGecko: Long Tail (Analytics with CoinGecko Data)**.
-<img width="1887" height="922" alt="Screenshot 2026-12-15 230430" src="https://github.com/user-attachments/assets/261eae01-3a7d-405f-833b-012493c1274f" />
 
 - **Live App (Vercel):** https://cohort-scope.vercel.app (Terminal: https://cohort-scope.vercel.app/terminal)
 - **3-Minute Demo Video:** `https://youtu.be/Cjbgn-450V4`
