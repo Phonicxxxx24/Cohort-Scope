@@ -21,17 +21,6 @@ Surface DEX dashboards rank tokens by raw 24h USD volume, which routinely masks 
 
 ---
 
-## Screenshots
-
-| View | Path | Preview |
-| :--- | :--- | :--- |
-| Editorial Landing Page & Live Telemetry | `/` | `docs/screenshots/01-landing-hero.png` |
-| CoinGlass-Style Boxy Terminal & Leaderboards | `/terminal` | `docs/screenshots/02-terminal-coinglass.png` |
-| 4-Cohort Autopsy Drawer, Canvas OHLCV & X Thread | `/terminal?autopsy=top` | `docs/screenshots/03-cohort-autopsy-drawer.png` |
-| Wallet PnL X-Ray, Frameless Embed & `/api/mcp` | `/embed/overview` & `/api/mcp` | `docs/screenshots/04-wallet-and-mcp.png` |
-
----
-
 ## How CoinGecko API is Used
 
 All upstream market requests run strictly on the server via [`src/lib/coingecko/client.ts`](src/lib/coingecko/client.ts) (`@coingecko/coingecko-typescript` Pro/Demo client + typed Pro wrappers) with TTL caching (`60s` pools/global, `180s` trades/OHLCV/security/wallets, `300s` categories/RWAs) and in-flight promise coalescing (`src/lib/cache.ts`). Every response is hashed into a canonical sorted-key JSON **SHA-256 `DataReceipt`** (`src/lib/receipts.ts`), and missing credentials fail loudly with `API_KEY_MISSING` banners rather than fabricated numbers. Visible `"Powered by CoinGecko API"` attribution linking to `https://www.coingecko.com/en/api` appears across `/`, `/terminal`, `/embed/*`, `/api/mcp`, `/api/actions/autopsy`, and exported X/Markdown briefs.
